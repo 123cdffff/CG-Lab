@@ -1,0 +1,22 @@
+# Python 虚拟环境
+.venv/
+venv/
+ENV/
+
+# Python 缓存文件
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE 配置
+.vscode/
+.idea/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 项目本地配置（如果有）
+*.log
+*.pot
